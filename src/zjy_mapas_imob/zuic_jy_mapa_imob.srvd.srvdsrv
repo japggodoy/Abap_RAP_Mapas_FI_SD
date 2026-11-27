@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Def – JYFI_ Mapa_IM'
+define service ZUIC_JY_MAPA_IMOB {
+  expose ZIC_JY_MAPA_IMOB;
+}

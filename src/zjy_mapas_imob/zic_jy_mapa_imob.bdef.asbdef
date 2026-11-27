@@ -1,0 +1,12 @@
+unmanaged implementation in class zbp_ic_jy_mapa_imob unique;
+//strict ( 2 ); //Uncomment this line in order to enable strict mode 2. The strict mode has two variants (strict(1), strict(2)) and is prerequisite to be future proof regarding syntax and to be able to release your BO.
+
+define behavior for ZIC_JY_MAPA_IMOB //alias <alias_name>
+//late numbering
+lock master
+authorization master ( global )
+{
+
+//  static action gerarPDF;
+  action gerarPDF;  /* "parameter ZAE_FILTRO_PDF; */
+}
