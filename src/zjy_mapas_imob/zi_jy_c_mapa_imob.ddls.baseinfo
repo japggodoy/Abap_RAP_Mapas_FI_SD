@@ -1,0 +1,15 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZI_JY_MAPA_IMOB"
+    ],
+    "ASSOCIATED": [
+      "ANLA",
+      "ANLB",
+      "ANLC"
+    ],
+    "BASE": [
+      "ZI_JY_MAPA_IMOB"
+    ]
+  }
+}

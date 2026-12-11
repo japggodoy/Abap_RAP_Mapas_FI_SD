@@ -1,0 +1,50 @@
+@Metadata.layer: #CORE
+
+@UI.headerInfo: { typeName: 'MAPA Amortizações',
+                  typeNamePlural: 'MAPA Amortização',
+                  title: { type: #STANDARD, value: 'anln1' } }
+
+annotate entity ZI_JY_C_MAPA_IMOB with
+
+{
+  @UI.lineItem: [ { position: 1, type: #FOR_ACTION, dataAction: 'gerarPDF', label: 'Gerar PDF' },
+                  { position: 10, label: 'Empresa' } ]
+  @UI.selectionField: [ { position: 10 } ]
+  rbukrs;
+
+  @UI.lineItem: [ { position: 20, label: 'Imobilizado' } ]
+  @UI.selectionField: [ { position: 20 } ]
+  anln1;
+
+  @UI.lineItem: [ { position: 30, label: 'Classe' } ]
+  @UI.selectionField: [ { position: 30 } ]
+  anlkl;
+
+  @UI.lineItem: [ { position: 40, label: 'Exercício' } ]
+  @UI.selectionField: [ { position: 40 } ]
+  gjahr;
+
+  @UI.lineItem: [ { position: 50, label: 'Período' } ]
+  @UI.selectionField: [ { position: 50 } ]
+  poper;
+
+  @UI.lineItem: [ { position: 60, label: 'Data Ref.' } ]
+  @UI.selectionField: [ { position: 60 } ]
+  bldat;
+
+  @UI.lineItem: [ { position: 70, label: 'Conta' } ]
+  @UI.selectionField: [ { position: 70 } ]
+  racct;
+
+  @UI.lineItem: [ { position: 80, label: 'Área Deprec' } ]
+  afabe;
+
+  @UI.lineItem: [ { position: 90, label: 'Ledger' } ]
+  rldnr;
+
+  @UI.lineItem: [ { position: 100, label: 'Idioma' } ]
+  spras;
+
+  @UI.lineItem: [ { position: 110, label: 'Texto' } ]
+  txt50;
+}

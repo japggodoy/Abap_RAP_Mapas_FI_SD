@@ -6,46 +6,7 @@
     <METADATA>
      <NAME>ZUIC_JY_MAPA_IMOB_O2</NAME>
      <TYPE>SRVB/SVB</TYPE>
-     <DESCRIPTION>Service Binding - JYFI_ Mapa_IM</DESCRIPTION>
-     <LINKS>
-      <item>
-       <HREF>versions</HREF>
-       <REL>http://www.sap.com/adt/relations/versions</REL>
-       <TITLE>Historic versions</TITLE>
-      </item>
-      <item>
-       <HREF>/sap/bc/adt/repository/informationsystem/abaplanguageversions?uri=%2Fsap%2Fbc%2Fadt%2Fbusinessservices%2Fbindings%2Fzuic_jy_mapa_imob_o2</HREF>
-       <REL>http://www.sap.com/adt/relations/informationsystem/abaplanguageversions</REL>
-       <TYPE>application/vnd.sap.adt.nameditems.v1+xml</TYPE>
-       <TITLE>Allowed ABAP language versions</TITLE>
-      </item>
-      <item>
-       <HREF>/sap/bc/adt/businessservices/odatav2/ZUIC_JY_MAPA_IMOB_O2</HREF>
-       <REL>http://www.sap.com/categories/odatav2</REL>
-       <TYPE>application/vnd.sap.adt.businessservices.odatav2.v2+xml</TYPE>
-       <TITLE>ODATAV2</TITLE>
-      </item>
-      <item>
-       <HREF>/sap/bc/adt/businessservices/testclass</HREF>
-       <REL>http://www.sap.com/categories/testclass</REL>
-       <TYPE>application/vnd.sap.adt.businessservices.testclass.v1+xml</TYPE>
-       <TITLE>TESTCLASS</TITLE>
-      </item>
-      <item>
-       <HREF>/sap/bc/adt/businessservices/testclass</HREF>
-       <REL>http://www.sap.com/categories/testclass</REL>
-       <TYPE>application/vnd.sap.adt.businessservices.testclassv4.v1+xml</TYPE>
-       <TITLE>TESTCLASSV4</TITLE>
-      </item>
-      <item>
-       <HREF>/sap/bc/adt/businessservices/semanticversion</HREF>
-       <REL>http://www.sap.com/categories/semanticversion</REL>
-       <TYPE>application/vnd.sap.adt.businessservices.semanticversion.v1+xml</TYPE>
-       <TITLE>SemanticVersion</TITLE>
-      </item>
-     </LINKS>
-     <RESPONSIBLE>RXGODOY</RESPONSIBLE>
-     <MASTER_LANGUAGE>EN</MASTER_LANGUAGE>
+     <DESCRIPTION>Publicar  ZIC_JY_MAPA_IMOB</DESCRIPTION>
     </METADATA>
     <CONTENT>
      <BIND_TYPE_IMPL>
@@ -61,9 +22,9 @@
          <SERVICE_VERSION>0001</SERVICE_VERSION>
          <RELEASE_STATE>NOT_RELEASED</RELEASE_STATE>
          <SRVD_REF>
-          <URI>/sap/bc/adt/ddic/srvd/sources/zuic_jy_mapa_imob</URI>
+          <URI>/sap/bc/adt/ddic/srvd/sources/zui_jyfi_mapa_im</URI>
           <TYPE>SRVD/SRV</TYPE>
-          <NAME>ZUIC_JY_MAPA_IMOB</NAME>
+          <NAME>ZUI_JYFI_MAPA_IM</NAME>
          </SRVD_REF>
          <BIND_TYPE_DATA>
           <CONTENT>

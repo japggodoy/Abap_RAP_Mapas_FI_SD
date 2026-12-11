@@ -1,0 +1,5 @@
+CLASS zbp_i_jy_mapa_imob DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zi_jy_mapa_imob.
+ENDCLASS.
+
+CLASS zbp_i_jy_mapa_imob IMPLEMENTATION.
+ENDCLASS.

@@ -1,26 +1,15 @@
 {
-"BASEINFO":
-{
-"FROM":
-[
-"ACDOCA",
-"ANLA",
-"ANLB",
-"ANLC"
-],
-"ASSOCIATED":
-[
-"ANLA",
-"ANLB",
-"ANLC"
-],
-"BASE":
-[],
-"ANNO_REF":
-[],
-"SCALAR_FUNCTION":
-[],
-"VERSION":0,
-"ANNOREF_EVALUATION_ERROR":""
-}
+  "BASEINFO": {
+    "FROM": [
+      "ACDOCA",
+      "ANLA",
+      "ANLB",
+      "ANLC"
+    ],
+    "ASSOCIATED": [
+      "ANLA",
+      "ANLB",
+      "ANLC"
+    ]
+  }
 }
